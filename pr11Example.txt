@@ -1,0 +1,2 @@
+I am writing to a file using FileWriter class in Java.
+This is the second line.

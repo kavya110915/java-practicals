@@ -1,0 +1,16 @@
+Write a program that demonstrates various file input/output operations.
+Java input output is a collection classes in java.io package. It is used to get data from source and write data to destination.
+eg: Input: Reading data from a file or keyboard.
+    Output: Writing data to a file or displaying data on the console.
+    Stream: A flow of data between a source and a destination.
+Variable store data temporarily while program runs. But when the program ends, the data is generally lost. So, file input output allows us to save data permanently so that it can be used later.
+    1. Permenant Storage: Store information in file so that it can be used even after the program terminates.
+    2. Retrieve saved data: Read previously stored information instead of entering it again every time.
+    3. Update information: Add new information or modify the contents of a file.
+    4. Manage Application Records: Save the student results, employee details, library records, bills, and other information.
+Different file input output operations:
+    1. Create a file: creates a new file using the File class and createNewMethod() method.
+    2. Write to a file: it uses the FileWriter class to store text in a file.
+    3. Read from a file: it uses the FileReader class and BufferReader to read stored data from a file.
+    4. Delete a file: it uses the delete() method of the File class to delete a file.
+    5. Append to a file: it adds new data to the end of an existing file without removing its previous contents. It uses the FileWriter class with the append mode set to true.
